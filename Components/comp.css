@@ -1,0 +1,22 @@
+#box{
+    height: 62px;
+    width: 62px;
+    background-color: white;
+    box-shadow: 0px .5px 2px .4px black;
+    color: #2B283A;
+    font-family: karla;
+    border-radius: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    cursor: pointer;
+    font-family: Karla ,sans-serif;
+    font-size: larger;
+    font-weight: 700;
+}
+button{
+    background: none;
+    border: none;
+}
